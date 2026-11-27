@@ -4,11 +4,12 @@ Static personal portfolio designed for GitHub Pages. The site presents GIS engin
 
 ## Version 2 foundation
 
-The portfolio separates client systems, institutional GIS, applied research, engineering tools, and public web work. Major private projects are documented through public-safe case studies rather than source-code exposure.
+The portfolio separates client systems, institutional GIS, applied research, engineering tools, and public web work. Company-related projects are presented through concise professional overviews. Internal implementation and organizational information remain confidential.
 
 Current case studies:
 
 - `projects/index.html`: crawlable project collection and internal-linking hub
+- `projects/aman-geo-portal.html`: confidentiality-first overview of Aman Geo Portal, an enterprise geospatial data platform
 - `projects/rawabi-bus-tracking.html`
 - `projects/asfour-market.html`
 - `projects/gemeco-academy.html`
@@ -36,11 +37,11 @@ Current commercial services:
 - `assets/images/spatial-network.png`: generated geospatial project artwork
 - `assets/images/tamer-assaf-geospatial-systems.jpg`: compressed, descriptive web and social image
 - `open_graph/Geospatial_Engineer_Portfolio_Banner.png`: primary website sharing image
-- `thumbanel_projects/`: project artwork in PNG plus optimized WebP delivery copies
+- `thumbanel_projects/`: project artwork and optimized WebP delivery copies
 - `assets/docs/Tamer_Assaf_CV.pdf`: downloadable curriculum vitae
 - `favicon.svg` and `site.webmanifest`: browser and installable-site identity
 - `404.html`: custom not-found page with recovery navigation
-- `projects/`: detailed public-safe case studies
+- `projects/`: concise professional project overviews
 - `services/`: outcome-led GIS and software engineering services
 - `robots.txt` and `sitemap.xml`: search-engine discovery
 
@@ -64,3 +65,5 @@ Push the contents of this directory to the root of `tamer-Assaf2/tamer-Assaf2.gi
 ## Privacy
 
 The public case studies intentionally omit private source code, credentials, client contact data, databases, API keys, sensitive procedures, and confidential screenshots.
+
+Aman Geo Portal is presented through its general purpose and professional contributions. Its proprietary implementation and organizational information remain confidential.
