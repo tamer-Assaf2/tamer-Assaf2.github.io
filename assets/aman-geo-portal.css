@@ -1,0 +1,40 @@
+.aman-project .case-hero {
+  min-height: auto;
+}
+.aman-brand {
+  display: inline-flex;
+  margin-bottom: 24px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  background: #10203b;
+}
+.aman-brand img {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+}
+.aman-project .section {
+  padding-block: clamp(56px, 7vw, 88px);
+}
+.aman-project .role-grid article {
+  min-height: auto;
+}
+.aman-project .case-hero-media figcaption,
+.aman-project .status-line span,
+.aman-project .case-evidence dt,
+.aman-project .tags span {
+  font-size: 0.875rem;
+}
+.aman-project .aman-capabilities {
+  margin-top: 36px;
+}
+.aman-card .case-thumbnail {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  background: #10203b;
+}
+.aman-card .case-thumbnail img {
+  object-fit: contain;
+}
