@@ -630,9 +630,14 @@ button {
   grid-row: span 2;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
+  justify-content: center;
+  gap: 20px;
   min-height: 420px;
   background: linear-gradient(145deg, var(--panel-strong), var(--panel));
+}
+
+.card.featured > * {
+  margin-block: 0;
 }
 
 .project-featured {
@@ -753,14 +758,54 @@ button {
 }
 
 .public-link {
-  display: flex;
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: space-between;
   gap: 20px;
   padding: 26px 4px;
   border-bottom: 1px solid var(--line);
   color: var(--text);
   text-decoration: none;
+}
+
+.public-link-logo {
+  display: grid;
+  place-items: center;
+  width: 88px;
+  height: 88px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.public-link-logo-dark {
+  background: #0b0b0d;
+}
+
+.public-link-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.public-link-copy {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .public-link {
+    grid-template-columns: 64px minmax(0, 1fr) auto;
+    gap: 14px;
+  }
+
+  .public-link-logo {
+    width: 64px;
+    height: 64px;
+    border-radius: 10px;
+  }
 }
 
 .public-link:first-child {
@@ -1846,6 +1891,92 @@ footer a {
 
 .credentials-section {
   background: var(--panel);
+}
+
+.trainer-credential {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 56px);
+  margin-bottom: clamp(52px, 7vw, 88px);
+  padding: clamp(24px, 3vw, 40px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--bg);
+}
+
+.trainer-credential-copy,
+.trainer-credential-media {
+  min-width: 0;
+}
+
+.trainer-credential h2 {
+  margin: 12px 0 18px;
+  font-size: clamp(2rem, 3.3vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+}
+
+.trainer-credential-focus {
+  margin: 0 0 12px;
+  color: var(--text);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.trainer-credential-issuer {
+  margin: 0;
+  color: var(--muted);
+}
+
+.trainer-credential-facts {
+  display: grid;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.trainer-credential-facts dt {
+  margin-bottom: 4px;
+  color: var(--accent2);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.trainer-credential-facts dd {
+  margin: 0;
+  color: var(--text);
+}
+
+.trainer-credential-media {
+  margin: 0;
+}
+
+.trainer-credential-media a {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.trainer-credential-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.trainer-credential-media figcaption {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+@media (max-width: 900px) {
+  .trainer-credential {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .credentials-layout {

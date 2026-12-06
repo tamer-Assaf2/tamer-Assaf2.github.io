@@ -1,0 +1,27 @@
+/* Keep the original gold DALAL7 mark on its dark brand background. */
+.case-thumbnail.dalal7-logo-media,
+.project-index-media.dalal7-logo-media,
+.case-hero-media .dalal7-logo-media {
+  background: #0b0b0d;
+}
+.case-thumbnail.dalal7-logo-media img,
+.project-index-media.dalal7-logo-media img,
+.case-hero-media .dalal7-logo-media img {
+  object-fit: contain;
+  padding: clamp(22px, 4vw, 48px);
+}
+.dalal7-project .case-hero {
+  min-height: auto;
+  padding-block: clamp(48px, 7vw, 88px);
+}
+.dalal7-project .dalal7-subtitle {
+  margin-bottom: 18px;
+  color: var(--text);
+  font-weight: 750;
+}
+.dalal7-project .case-hero-media picture {
+  aspect-ratio: 4 / 3;
+}
+.dalal7-project .case-hero-media figcaption {
+  font-size: 0.875rem;
+}

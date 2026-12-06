@@ -1,0 +1,27 @@
+/* Keep the existing PerfectMood restaurant mark on a dark brand surface. */
+.case-thumbnail.perfectmood-logo-media,
+.project-index-media.perfectmood-logo-media,
+.case-hero-media .perfectmood-logo-media {
+  background: #0b0b0d;
+}
+.case-thumbnail.perfectmood-logo-media img,
+.project-index-media.perfectmood-logo-media img,
+.case-hero-media .perfectmood-logo-media img {
+  object-fit: contain;
+  padding: clamp(12px, 2vw, 24px);
+}
+.perfectmood-project .case-hero {
+  min-height: auto;
+  padding-block: clamp(48px, 7vw, 88px);
+}
+.perfectmood-project .perfectmood-subtitle {
+  margin-bottom: 18px;
+  color: var(--text);
+  font-weight: 750;
+}
+.perfectmood-project .case-hero-media picture {
+  aspect-ratio: 4 / 3;
+}
+.perfectmood-project .case-hero-media figcaption {
+  font-size: 0.875rem;
+}

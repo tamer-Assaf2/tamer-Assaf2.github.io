@@ -1,0 +1,27 @@
+/* Preserve the supplied square brand mark within existing project layouts. */
+.case-thumbnail.ramallah-logo-media,
+.project-index-media.ramallah-logo-media,
+.case-hero-media .ramallah-logo-media {
+  background: #fff;
+}
+.case-thumbnail.ramallah-logo-media img,
+.project-index-media.ramallah-logo-media img,
+.case-hero-media .ramallah-logo-media img {
+  object-fit: contain;
+  padding: clamp(18px, 3vw, 36px);
+}
+.ramallah-project .case-hero {
+  min-height: auto;
+  padding-block: clamp(48px, 7vw, 88px);
+}
+.ramallah-project .ramallah-subtitle {
+  margin-bottom: 18px;
+  color: var(--text);
+  font-weight: 750;
+}
+.ramallah-project .case-hero-media picture {
+  aspect-ratio: 4 / 3;
+}
+.ramallah-project .case-hero-media figcaption {
+  font-size: 0.875rem;
+}

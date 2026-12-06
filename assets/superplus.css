@@ -1,0 +1,27 @@
+/* Preserve the original SuperPlus logo on a white brand surface. */
+.case-thumbnail.superplus-logo-media,
+.project-index-media.superplus-logo-media,
+.case-hero-media .superplus-logo-media {
+  background: #fff;
+}
+.case-thumbnail.superplus-logo-media img,
+.project-index-media.superplus-logo-media img,
+.case-hero-media .superplus-logo-media img {
+  object-fit: contain;
+  padding: clamp(12px, 2vw, 24px);
+}
+.superplus-project .case-hero {
+  min-height: auto;
+  padding-block: clamp(48px, 7vw, 88px);
+}
+.superplus-project .superplus-subtitle {
+  margin-bottom: 18px;
+  color: var(--text);
+  font-weight: 750;
+}
+.superplus-project .case-hero-media picture {
+  aspect-ratio: 4 / 3;
+}
+.superplus-project .case-hero-media figcaption {
+  font-size: 0.875rem;
+}

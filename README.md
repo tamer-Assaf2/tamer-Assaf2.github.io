@@ -10,10 +10,14 @@ Current case studies:
 
 - `projects/index.html`: crawlable project collection and internal-linking hub
 - `projects/aman-geo-portal.html`: confidentiality-first overview of Aman Geo Portal, an enterprise geospatial data platform
+- `projects/ramallah-digital.html`: financial management and media platform, with invoicing, accounting, payments, and reporting
 - `projects/rawabi-bus-tracking.html`
 - `projects/asfour-market.html`
 - `projects/gemeco-academy.html`
 - `projects/falcon-gis.html`
+- `projects/dalal7.html`: bilingual personal and executive development platform with guided journeys, reports, payments, and corporate seats
+- `projects/superplus.html`: bilingual water purification company website and product catalog with content administration
+- `projects/perfectmood.html`: restaurant website and digital menu with categories, sizes, extras, availability, and content administration
 
 Current technical insights:
 
