@@ -1,0 +1,42 @@
+/* Analytics portfolio sections share the site's muted theme tokens. */
+.analytics-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 88px);
+}
+.analytics-intro h2 { max-width: 16ch; }
+.analytics-intro > p:not(.section-kicker),
+.analytics-feature > p:not(.section-kicker) { color: var(--muted); max-width: 62ch; }
+.analytics-intro .tags { margin-block: 24px 28px; }
+.analytics-feature, .analytics-flow {
+  padding: clamp(24px, 3.5vw, 44px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: linear-gradient(145deg, var(--panel-strong), var(--panel));
+}
+.analytics-feature > h3 { margin: 12px 0; font-size: clamp(1.6rem, 2.4vw, 2.2rem); line-height: 1.15; }
+.analytics-feature .section-kicker, .analytics-flow > .section-kicker { margin-top: 0; }
+.analytics-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 28px 0; padding-block: 24px; border-block: 1px solid var(--line); }
+.analytics-facts > div { display: flex; flex-direction: column-reverse; gap: 8px; }
+.analytics-facts dt { color: var(--muted); font-size: .82rem; }
+.analytics-facts dd { margin: 0; font-size: clamp(2.6rem, 5vw, 4rem); font-weight: 650; line-height: 1; letter-spacing: -.05em; color: var(--accent2); }
+.analytics-details { margin: 20px 0 0; padding-left: 1.2em; color: var(--muted); }
+.analytics-details li + li { margin-top: 12px; }
+.analytics-details li::marker { color: var(--accent); }
+.analytics-flow ol { margin: 28px 0 0; padding: 0; list-style: none; }
+.analytics-flow li { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 18px; padding-block: 22px; border-top: 1px solid var(--line); }
+.analytics-flow li:last-child { padding-bottom: 0; }
+.analytics-step { padding-top: 3px; color: var(--accent2); font-size: .85rem; font-weight: 700; }
+.analytics-flow h3 { margin: 0 0 6px; font-size: 1.3rem; }
+.analytics-flow li p { margin: 0; color: var(--muted); font-size: .93rem; }
+.analytics-project .case-hero-copy h1 { font-size: clamp(2.65rem, 5.6vw, 5.6rem); overflow-wrap: normal; }
+@media (max-width: 900px) {
+  .analytics-showcase { grid-template-columns: 1fr; }
+  .analytics-intro h2 { max-width: 22ch; }
+}
+@media (max-width: 420px) {
+  .analytics-feature, .analytics-flow { padding: 22px; }
+  .analytics-flow li { grid-template-columns: 26px minmax(0, 1fr); gap: 12px; }
+  .analytics-project .case-hero-copy h1 { font-size: 2.65rem; }
+}

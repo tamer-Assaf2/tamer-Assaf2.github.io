@@ -366,7 +366,7 @@
 }
 
 .token-string {
-  color: #08745f;
+  color: #456a59;
 }
 
 .token-number,
@@ -389,7 +389,7 @@
 }
 
 :root[data-theme="dark"] .token-string {
-  color: #79dfc3;
+  color: #a6beb0;
 }
 
 :root[data-theme="dark"] .token-number,
@@ -404,7 +404,7 @@
   }
 
   :root:not([data-theme="light"]) .token-string {
-    color: #79dfc3;
+    color: #a6beb0;
   }
 
   :root:not([data-theme="light"]) .token-number,

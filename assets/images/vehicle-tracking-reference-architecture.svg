@@ -3,27 +3,27 @@
   <desc id="description">GPS devices send observations through an authenticated protocol adapter and validation layer. Accepted events are stored in history and processed into current state, spatial events, and real-time messages. Authorized dashboards recover from snapshots and receive incremental WebSocket updates. History supports reporting and analytics, while spatial events feed notifications and audit logs.</desc>
   <defs>
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
-      <path d="M0,0 L0,6 L9,3 z" fill="#147d75" />
+      <path d="M0,0 L0,6 L9,3 z" fill="#4b657e" />
     </marker>
     <style>
       .bg { fill: #f4f7f8; }
       .lane { fill: #ffffff; stroke: #cbd8dc; stroke-width: 2; }
       .box { fill: #ffffff; stroke: #96acb2; stroke-width: 2; }
-      .accent { fill: #e8f5f2; stroke: #147d75; stroke-width: 2.5; }
+      .accent { fill: #eaf0f5; stroke: #4b657e; stroke-width: 2.5; }
       .label { fill: #1b292d; font: 700 20px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; text-anchor: middle; }
       .detail { fill: #53676c; font: 15px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; text-anchor: middle; }
-      .lane-title { fill: #147d75; font: 800 16px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: 1px; }
-      .flow { fill: none; stroke: #147d75; stroke-width: 3; marker-end: url(#arrow); }
+      .lane-title { fill: #4b657e; font: 800 16px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: 1px; }
+      .flow { fill: none; stroke: #4b657e; stroke-width: 3; marker-end: url(#arrow); }
       @media (prefers-color-scheme: dark) {
         .bg { fill: #101719; }
         .lane { fill: #151f22; stroke: #34484e; }
         .box { fill: #192528; stroke: #526a70; }
-        .accent { fill: #173431; stroke: #56c7bb; }
+        .accent { fill: #202f3d; stroke: #7894ad; }
         .label { fill: #ecf4f4; }
         .detail { fill: #afc0c3; }
-        .lane-title { fill: #72d8ce; }
-        .flow { stroke: #56c7bb; }
-        #arrow path { fill: #56c7bb; }
+        .lane-title { fill: #a2b5c7; }
+        .flow { stroke: #7894ad; }
+        #arrow path { fill: #7894ad; }
       }
     </style>
   </defs>

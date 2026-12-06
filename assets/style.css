@@ -4,8 +4,8 @@
   --text: #eef5ff;
   --muted: #9db0c7;
   --line: #1c3047;
-  --accent: #4cc9f0;
-  --accent2: #80ffdb;
+  --accent: #7894ad;
+  --accent2: #a2b5c7;
   --max: 1120px;
 }
 * {
@@ -246,7 +246,7 @@ body {
   padding: 28px;
 }
 .reference {
-  background: linear-gradient(90deg, rgba(76, 201, 240, 0.05), transparent);
+  background: linear-gradient(90deg, rgba(120, 148, 173, 0.05), transparent);
 }
 .contact {
   padding-bottom: 120px;
@@ -361,7 +361,7 @@ footer {
   }
 }
 
-/* 2026 portfolio refresh */
+/* Muted slate-blue accents with separate button and text contrast values. */
 :root {
   color-scheme: light;
   --bg: #f4f7f8;
@@ -370,9 +370,9 @@ footer {
   --text: #101820;
   --muted: #52616b;
   --line: #c9d4d8;
-  --accent: #087f79;
-  --accent2: #05655f;
-  --on-accent: #f4fbfa;
+  --accent: #4b657e;
+  --accent2: #3e586f;
+  --on-accent: #f7f9fc;
   --header: rgba(244, 247, 248, 0.9);
   --shadow: rgba(18, 56, 61, 0.14);
   --max: 1180px;
@@ -387,9 +387,9 @@ footer {
     --text: #edf4f3;
     --muted: #a4b6ba;
     --line: #283943;
-    --accent: #58c4bb;
-    --accent2: #7ed7cf;
-    --on-accent: #071413;
+    --accent: #7894ad;
+    --accent2: #a2b5c7;
+    --on-accent: #101923;
     --header: rgba(11, 17, 24, 0.9);
     --shadow: rgba(2, 11, 13, 0.42);
   }
@@ -403,9 +403,9 @@ footer {
   --text: #edf4f3;
   --muted: #a4b6ba;
   --line: #283943;
-  --accent: #58c4bb;
-  --accent2: #7ed7cf;
-  --on-accent: #071413;
+  --accent: #7894ad;
+  --accent2: #a2b5c7;
+  --on-accent: #101923;
   --header: rgba(11, 17, 24, 0.9);
   --shadow: rgba(2, 11, 13, 0.42);
 }
@@ -553,17 +553,17 @@ button {
   position: absolute;
   inset: auto 14px 14px;
   padding: 12px 14px;
-  border: 1px solid rgba(244, 251, 250, 0.22);
+  border: 1px solid rgba(247, 249, 252, 0.22);
   border-radius: 12px;
-  background: rgba(7, 20, 19, 0.82);
-  color: #edf7f6;
+  background: rgba(16, 25, 35, 0.82);
+  color: #edf2f7;
   font-size: 0.86rem;
   line-height: 1.4;
   backdrop-filter: blur(12px);
 }
 
 .portrait-card figcaption span {
-  color: #b8cfcc;
+  color: #bdc9d5;
   font-size: 0.78rem;
 }
 

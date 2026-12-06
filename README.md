@@ -19,6 +19,8 @@ Current case studies:
 - `projects/superplus.html`: bilingual water purification company website and product catalog with content administration
 - `projects/perfectmood.html`: restaurant website and digital menu with categories, sizes, extras, availability, and content administration
 
+- `projects/operational-analytics.html`: Power BI data preparation, DAX modeling, temporal and geographic reporting, and decision support; institutional records are excluded
+
 Current technical insights:
 
 - `insights/index.html`: crawlable technical-writing hub
@@ -35,6 +37,7 @@ Current commercial services:
 
 - `index.html`: semantic page content and SEO metadata
 - `assets/style.css`: responsive light and dark themes
+- `assets/analytics.css`: analytics showcase and case-study workflow using shared theme tokens
 - `assets/insights.css`: editorial layouts for the Insights hub and articles
 - `assets/script.js`: navigation, theme preference, and reveal behavior
 - `assets/images/profile.jpeg`: profile portrait
@@ -71,3 +74,7 @@ Push the contents of this directory to the root of `tamer-Assaf2/tamer-Assaf2.gi
 The public case studies intentionally omit private source code, credentials, client contact data, databases, API keys, sensitive procedures, and confidential screenshots.
 
 Aman Geo Portal is presented through its general purpose and professional contributions. Its proprietary implementation and organizational information remain confidential.
+
+## Analytics presentation
+
+The analytics case describes verified report definitions: four report views, 32 added DAX measures, Power Query preparation, a calendar dimension, and optional Python development utilities. No operational datasets, PBIX files, screenshots, private paths, or source code are copied into this website. Anaconda and Jupyter Notebook appear in the personal toolkit; the Power BI case does not claim notebook-based modeling or machine-learning results.
